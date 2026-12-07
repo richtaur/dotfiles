@@ -34,6 +34,14 @@ brew "imagemagick"
 # https://nodejs.org/en
 brew "node"
 
+# Odin: Programming language
+# https://odin-lang.org/
+brew "odin"
+
+# OxiPNG: Shrinks PNG files with no quality loss
+# https://rustutils.com/tools/oxipng/
+brew "oxipng"
+
 # WebP: Compression for web images
 # https://developers.google.com/speed/webp/
 brew "webp"
